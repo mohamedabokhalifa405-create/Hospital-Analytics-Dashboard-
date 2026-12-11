@@ -14,8 +14,9 @@ An interactive Hospital Analytics Dashboard developed to analyze hospital data a
 
 📌 Dashboard Sections
 ## Dashboard Preview
-![Overview](
-.png)
+![Overview](overview.png)
+
+
 
 ## Key Insights
 - 70.7% of appointments were completed, while 13% were cancelled.
