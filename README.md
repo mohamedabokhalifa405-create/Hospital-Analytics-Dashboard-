@@ -13,25 +13,7 @@ An interactive Hospital Analytics Dashboard developed to analyze hospital data a
 * Power Query
 
 📌 Dashboard Sections
-## Dashboard Preview
 
-### Overview
-![Overview](Annotation 2026-10-06 224635.png)
-
-### Patients
-![Patients](Annotation 2026-10-06 224753.png)
-
-### Appointments
-![Appointments](Annotation 2026-10-06 224828.png)
-
-### Doctors
-![Doctors](Annotation 2026-10-06 224909.png)
-
-### Payments
-![Payments](Annotation 2026-10-06 224941.png)
-
-### Medical Records
-![Medical Records](Annotation 2026-10-06 225015.png)
 
 ## Key Insights
 - 70.7% of appointments were completed, while 13% were cancelled.
