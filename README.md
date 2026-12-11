@@ -14,9 +14,48 @@ An interactive Hospital Analytics Dashboard developed to analyze hospital data a
 
 📌 Dashboard Sections
 ## Dashboard Preview
-![Overview](<img width="1168" height="752" alt="Annotation 2026-10-06 224753" src="https://github.com/user-attachments/assets/f4850db4-fe6c-4de3-8fa9-e76dba687273" />
-)
+## 📊 Hospital Analytics Dashboard
 
+### Dashboard Overview
+![Overview](overview.png)
+
+### Dashboard Screenshots
+
+![Hospital Screenshot](Annotation%202024-12-16%20153330.png)
+![Hospital Screenshot](Annotation%202024-12-16%20154301.png)
+![Hospital Screenshot](Annotation%202024-12-16%20154448.png)
+![Hospital Screenshot](Annotation%202024-12-16%20154547.png)
+
+### Hospital Project Images
+
+![Hospital](Annotation%202026-02-02%20150521.png)
+![Hospital](Annotation%202026-02-02%20150555.png)
+![Hospital](Annotation%202026-02-02%20150653.png)
+![Hospital](Annotation%202026-02-02%20151349.png)
+
+### Power BI Dashboard
+
+![Dashboard](Annotation%202026-08-01%20011841.png)
+![Dashboard](Annotation%202026-08-01%20011843.png)
+![Dashboard](Annotation%202026-08-01%20021945.png)
+![Dashboard](Annotation%202026-08-01%20023024.png)
+![Dashboard](Annotation%202026-08-01%20023656.png)
+
+### Dashboard Analysis Pages
+
+![Analysis](Annotation%202026-08-11%20035220.png)
+![Analysis](Annotation%202026-08-11%20035221.png)
+![Analysis](Annotation%202026-08-11%20040301.png)
+
+### Final Dashboard Design
+
+![Final Dashboard](Annotation%202026-10-06%20224753.png)
+![Final Dashboard](Annotation%202026-10-06%20224828.png)
+![Final Dashboard](Annotation%202026-10-06%20224909.png)
+![Final Dashboard](Annotation%202026-10-06%20224941.png)
+![Final Dashboard](Annotation%202026-10-06%20225015.png)
+![Final Dashboard](Annotation%202026-10-06%20225105.png)
+![Final Dashboard](Annotation%202026-10-06%20225134.png)
 
 
 ## Key Insights
