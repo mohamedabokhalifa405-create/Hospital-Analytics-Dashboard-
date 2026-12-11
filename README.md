@@ -14,7 +14,8 @@ An interactive Hospital Analytics Dashboard developed to analyze hospital data a
 
 📌 Dashboard Sections
 ## Dashboard Preview
-![Overview](overview.png)
+![Overview](<img width="1168" height="752" alt="Annotation 2026-10-06 224753" src="https://github.com/user-attachments/assets/f4850db4-fe6c-4de3-8fa9-e76dba687273" />
+)
 
 
 
